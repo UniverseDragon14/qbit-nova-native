@@ -120,6 +120,6 @@ It is not yet a production security product, physical quantum computer, or final
 
 ## License
 
-No open-source license has been assigned yet.
+Copyright 2026 Abdul Azeez Mohamed Aslam (Universal Dragon Aslam).
 
-Public visibility does not automatically grant redistribution, modification, or commercial-use rights.
+Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for the complete license text.
